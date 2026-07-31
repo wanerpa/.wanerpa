@@ -1,16 +1,9 @@
 # Wa Nerpa
 
-Wa Nerpa is a small group of developers building projects for fun and for learning, while still aiming to ship high-quality work.
+Wa Nerpa is a small developer group building AI tools, web apps, and software projects.
 
-We experiment with AI tools, software projects, and web products, focusing on practical ideas and clean execution rather than hype.
+We focus on practical ideas, clean design, and quality execution.
 
-## What We Do
-- AI tools and experiments  
-- Software and web applications  
-- Side projects and prototypes  
+## Collaborate
 
-## Joining or Collaborating
-Wa Nerpa is a small, informal group.  
-If you’re interested in joining, collaborating, or learning more, click on one of the members and reach out using the links on their profiles.
-
-Thanks for checking out our work.
+Interested in joining or working with us? Reach out through a member’s profile.
